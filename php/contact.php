@@ -46,7 +46,7 @@
             $safeFirstname = stripHeaderInjection($array['firstname']);
             $safeName = stripHeaderInjection($array['name']);
             $safeEmail = stripHeaderInjection($array['email']);
-            $headers="from: {$safeFirstname} {$safeName} <{$safeEmail}>\r\nReply-to: {$safeEmail}";
+            $headers="From: {$safeFirstname} {$safeName} <{$emailTo}>\r\nReply-to: {$safeEmail}";
             mail($emailTo,"Un message de votre site",$emailText,$headers);
         }
 
