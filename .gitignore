@@ -1,0 +1,21 @@
+# Credentials — never commit real secrets
+**/secret/
+
+# Stray debug/log files
+*.log
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings (machine/session-specific, not project config)
+.claude/settings.local.json
+
+# README pour le repo spécial du profil GitHub (NathanRRR/NathanRRR) — n'appartient pas à ce repo
+profilGithub/
+
+# Liste de tâches perso, pas destinée à être publique
+TODO.md
+
+# Instructions internes pour Claude Code, pas destinées à être publiques
+CLAUDE.md

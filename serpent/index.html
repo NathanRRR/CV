@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8"/>
+        <title>Serpent</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- On importe jquery, léger, seulement utilisé pour les clics et l'affichage du score -->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <a class="back-link" href="../index.html#portfolio">&larr; Retour au portfolio</a>
+
+        <section id="game-container">
+            <h1>Serpent</h1>
+            <p id="score-board">Score : <span id="score">0</span></p>
+
+            <canvas id="game" width="400" height="400"></canvas>
+
+            <p class="controls">Flèches directionnelles ou ZQSD pour se déplacer</p>
+
+            <div id="game-over" class="hidden">
+                <p>Perdu ! Score final : <span id="final-score">0</span></p>
+                <button id="restart">Rejouer</button>
+            </div>
+        </section>
+
+        <script src="js/script.js"></script>
+    </body>
+</html>

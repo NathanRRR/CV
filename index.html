@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <title>CV Nathan RIVIERE</title>
+        <meta charset="utf-8"/>
+        <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+        <link rel="manifest" href="images/site.webmanifest">
+        <!-- On regarde les dimensions de l'écran-->
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- On importe jQuery et Bootstrap-->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-iYQeCzEYFbKjA/T2uDLTpkwGzCiq6soy8tYaI1GyVh/UjpbCx/TYkiZhlZB6+fzT" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-u1OknCvxWvY5kfmNBILK2hRnQC3Pr17a+RTT6rIHI7NnikvbZlHgTPOOmMi466C8" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+        <!-- On importe les polices d'écritures supplémentaires-->
+        <link href='http://fonts.googleapis.com/css?family=Lato' rel='stylesheet' type='text/css'>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js"></script>
+    </head>
+    
+    
+    <body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="60">
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+            <div class="container">
+                <div class="navbar-brand" href="#"></div>
+                    <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#myNavbar" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><i class="bi bi-list"></i></button>
+                
+                <div class="collapse navbar-collapse justify-content-center" id="myNavbar">
+                    <ul class="nav nav-pills navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="#about">Moi</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#skills">Compétences</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#experience">Expérience</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#loisirs">Loisirs</a></li>
+                        <!-- <li class="nav-item"><a class="nav-link" href="#recommandations">Recommandations</a></li> -->
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <section id="about" class="container-fluid">
+            <div class="col-8 col-lg-4 profile-picture">
+                <img src="images/photo_profil.jpg" alt="Nathan" class="rounded-circle">
+            </div>
+            <div class="heading">
+                <h1>Salut, moi c'est Nathan RIVIERE</h1>
+                <h3>Développeur</h3>
+                <a href="docs/CV_NATHAN_RIVIERE.pdf" class="button1">Télécharger mon CV</a>
+            </div>
+            <div class="about-card">
+                <p class="aboutme">🎓 Étudiant en informatique passionné par le développement logiciel et les nouvelles technologies, je cherche à approfondir mes compétences en programmation et en conception d'applications.</p>
+
+                <p class="aboutme">💻 J'ai déjà travaillé sur plusieurs projets universitaires et personnels en <span class="lang">Python</span>, <span class="lang">Java</span> et <span class="lang">JavaScript</span>, qui m'ont permis de renforcer mes connaissances en algorithmique et en développement web.</p>
+
+                <p class="aboutme">🚀 Curieux, rigoureux et motivé, je souhaite rejoindre une équipe dynamique pour apprendre, contribuer et progresser dans un environnement stimulant.</p>
+
+                <p class="aboutme">🔍 Actuellement à la recherche d'un stage en développement informatique.</p>
+            </div>
+        </section>
+        <section id="skills">
+            <div class="red-divider"></div>
+            <div class="heading">
+                <h2>Compétences</h2>
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-lg-6">
+                        <div class="category-block">
+                            <div class="skill-category">
+                                <h4>Dév Web</h4>
+                                <div class="skill-card">
+                                    <h3>HTML & CSS</h3>
+                                    <p>Maîtrise des fondamentaux du web. Expériences avec <span class="lang">PHP</span> et <span class="lang">Bootstrap</span>.</p>
+                                </div>
+                                <div class="skill-card">
+                                    <h3>JavaScript</h3>
+                                    <p>Compétences en <span class="lang">JavaScript</span> et <span class="lang">jQuery</span> pour rendre les pages interactives.</p>
+                                </div>
+                                <div class="skill-card">
+                                    <h3>React</h3>
+                                    <p>Expérience avec <span class="lang">React</span> pour construire des interfaces dynamiques et des SPA.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="category-block">
+                            <div class="skill-category">
+                                <h4>Dév logicielle</h4>
+                                <div class="skill-card">
+                                    <h3>Java</h3>
+                                    <p>Connaissances solides en <span class="lang">Java</span>, projets académiques et exercices de programmation.</p>
+                                </div>
+                                <div class="skill-card">
+                                    <h3>Kotlin</h3>
+                                    <p>Développement mobile et logiciel avec <span class="lang">Kotlin</span> (applications Android).</p>
+                                </div>
+                                <div class="skill-card">
+                                    <h3>Langage C</h3>
+                                    <p>Notions de programmation en <span class="lang">C</span> et algorithmique.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-6">
+                        <div class="category-block">
+                            <div class="skill-category">
+                                <h4>Gestion des données</h4>
+                                <div class="skill-card">
+                                    <h3>SQL</h3>
+                                    <p>Bonne pratique de SQL (MySQL, phpMyAdmin) pour la gestion de bases de données.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="category-block">
+                            <div class="skill-category">
+                                <h4>Réseau</h4>
+                                <div class="skill-card">
+                                    <h3>Réseau & Systèmes</h3>
+                                    <p>Notions de réseau, configuration basique et administration système.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="category-block">
+                            <div class="skill-category">
+                                <h4>Complémentaires</h4>
+                                <div class="skill-card">
+                                    <h3>Anglais</h3>
+                                    <p>Niveau C1 — compréhension et communication efficaces.</p>
+                                </div>
+                                <div class="skill-card">
+                                    <h3>Outils / Méthodes</h3>
+                                    <p><span class="lang">Git</span>, gestion de projet, bonnes pratiques de développement.</p>
+                                </div>
+                                <div class="skill-card">
+                                    <h3>Permis</h3>
+                                    <p>Permis <strong>B</strong> — Véhicule léger.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="experience">
+            <div class="container">
+                <div class="white-divider"></div>
+                <div class="heading">
+                    <h2>Expérience Professionnelle</h2>
+                </div>
+                <ul class="timeline">
+                    <li>
+                        <div class="timeline-badge">
+                            <span><i class="bi bi-briefcase"></i></span>
+                        </div>
+                        <div class="timeline-panel-container">
+                            <div class="timeline-panel">
+                                <div class="timeline-heading">
+                                    <h3>Enseignement dans le secondaire</h3>
+                                    <h4>Professeur de Mathématiques en Collège</h4>
+                                    <p class="text-muted"><span><i class="bi bi-clock-history"></i></span> 2018 - 2019</p>
+                                </div>
+                                <div class="timeline-body">
+                                    <p>Enseigner les mathématiques dans des classes de sixième.</p>
+                                    <p>Enseigner des notions de programmation avec Scratch.</p>
+                                    <p>Travailler en équipe et coopérer avec les parents.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="timeline-badge">
+                            <span><i class="bi bi-briefcase"></i></span>
+                        </div>
+                        <div class="timeline-panel-container-inverted">
+                            <div class="timeline-panel">
+                                <div class="timeline-heading">
+                                    <h3>Enseignement dans le secondaire</h3>
+                                    <h4>Professeur de Mathématiques en Lycée</h4>
+                                    <p class="text-muted"><span><i class="bi bi-clock-history"></i></span> 2017 - 2018</p>
+                                </div>
+                                <div class="timeline-body">
+                                    <p>Enseigner les mathématiques dans des classes de seconde.</p>
+                                    <p>Enseigner des notions de programmation avec Python.</p>
+                                    <p>Aborder les méthodes et pratiques scientifiques.</p>
+                                    <p>Travailler en équipe et coopérer avec les parents.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="timeline-badge">
+                            <span><i class="bi bi-briefcase"></i></span>
+                        </div>
+                        
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section id="education">
+            <div class="container">
+                <div class="red-divider">
+                </div>
+                <div class="heading">
+                    <h2>Education</h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="education-block">
+                            <h5>2013-2015</h5>
+                            <span><i class="bi bi-award"></i></span>
+                            <h3>Lycée Leconte de Lisle</h3>
+                            <h4>CPGE MPSI-MP</h4>
+                            <div class="red-divider"></div>
+                            <p>Mathématiques</p>
+                            <p>Physique</p>
+                            <p>Sciences de l'ingénieur</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="education-block">
+                            <h5>2016</h5>
+                            <span><i class="bi bi-award"></i></span>
+                            <h3>Université de la Réunion</h3>
+                            <h4>Licence de Mathématiques</h4>
+                            <div class="red-divider"></div>
+                            <p>Analyse</p>
+                            <p>Algèbre</p>
+                            <p>Géométrie</p>
+                            <p>Probabilités</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="education-block">
+                            <h5>2016-2019</h5>
+                            <h3>Université de la Réunion</h3>
+                            <h4>MEEF Mathématiques</h4>
+                            <div class="red-divider"></div>
+                            <p>Mathématiques, Epistémologie, Didactique</p>
+                            <p>Stage en établissement</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="education-block">
+                            <h5>2020-2022</h5>
+                            <span><i class="bi bi-award"></i></span>
+                            <h3>Université de la Réunion</h3>
+                            <h4>Licence d'informatique</h4>
+                            <div class="red-divider"></div>
+                            <p>Langages de programmation</p>
+                            <p>Analyse de données</p>
+                            <p>Réseau</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="portfolio">
+            <div class="container">
+                <div class="white-divider"></div>
+                <div class="heading">
+                    <h2>Portfolio</h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <a href="voyage/index.html" target="_blank" rel="noopener noreferrer">
+                            <img src="images/voyage.png" class="img-thumbnail" alt="voyage">
+                        </a>
+                    </div>
+                    <div class="col-md-4">
+                        <a href="serpent/index.html" target="_blank" rel="noopener noreferrer">
+                            <img src="images/serpent.png" class="img-thumbnail" alt="serpent">
+                        </a>
+                    </div>
+                    <div class="col-md-4">
+                        <a href="actrices/index.html" target="_blank" rel="noopener noreferrer">
+                            <img src="images/actrices.png" class="img-thumbnail" alt="actrices">
+                        </a>
+                    </div>
+                    <div class="col-md-4">
+                        <a href="burger/index.php" target="_blank" rel="noopener noreferrer">
+                            <img src="images/burger.png" class="img-thumbnail" alt="burger">
+                        </a>
+                    </div>
+
+                    <div class="col-md-4">
+                        <a href="burger/admin/index.php" target="_blank" rel="noopener noreferrer">
+                            <img src="images/burger.png" class="img-thumbnail" alt="burger">Admin
+                        </a>
+                    </div>
+
+                    <div class="col-md-4">
+                        <a  href="android/index.html" target="_blank" rel="noopener noreferrer">
+                            <img src="images/android.jpg" class="img-thumbnail" alt="android">
+                        </a>
+                    </div>
+                    <div class="col-md-4">
+                        <a  href="http://blog.rivierenathan.fr" target="_blank" rel="noopener noreferrer">
+                            <img src="images/rootme.png" class="img-thumbnail" alt="rootme">
+                        </a>
+                    </div>
+                    <div class="col-md-4">
+                        <a  href="http://eguitare.rivierenathan.fr/" target="_blank" rel="noopener noreferrer">
+                            <img src="images/eguitare.png" class="img-thumbnail" alt="eguitare">
+                        </a>
+                    </div>
+                    <div class="col-md-4">
+                        <a  href="http://films.rivierenathan.fr/" target="_blank" rel="noopener noreferrer">
+                            <img src="images/films.png" class="img-thumbnail" alt="films">
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section id="recommandations">
+            <div class="container">
+                <div class="red-divider"></div>
+                <div class="heading">
+                    <h2>Recommandations</h2>
+                </div>
+                <div id="myCarousel" class="carousel slide text-center" data-bs-ride="carousel">
+                    <ol class="carousel-indicators">
+                        <li data-bs-target="#myCarousel" data-bs-slide-to="0" class="active"></li>
+                        <li data-bs-target="#myCarousel" data-bs-slide-to="1"></li>
+                        <li data-bs-target="#myCarousel" data-bs-slide-to="2"></li>
+                    </ol>
+                    <div class="carousel-inner" role="listbox">
+                        <div class="carousel-item active">
+                            <h3>"..."</h3>
+                            <h4>...</h4>
+                        </div>
+                        <div class="carousel-item">
+                            <h3>"..."</h3>
+                            <h4>...</h4>
+                        </div>
+                        <div class="carousel-item">
+                            <h3>"..."</h3>
+                            <h4>...</h4>
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#myCarousel" data-bs-slide="prev" role="button">
+                    <span><i class="bi bi-chevron-left"></i></span></a>
+                    <a class="carousel-control-next" href="#myCarousel" data-bs-slide="next" role="button">
+                    <span><i class="bi bi-chevron-right"></i></span></a>
+                </div>
+            
+            </div>
+        </section>
+        <section id="loisirs">
+            <div class="container">
+                <div class="white-divider"></div>
+                <div class="heading">
+                    <h2>Loisirs</h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="hobby-card">
+                            <h3>Escalade</h3>
+                            <p>Pratique régulière en salle et en falaise.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="hobby-card">
+                            <h3>Cinéma</h3>
+                            <p>Passion pour le cinéma de divertissement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <div class="container">
+            <div class="white-divider"></div>
+            <div class="heading"><h2>Contact</h2></div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <form id="contact-form" method="post" action="" role="form">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label for="firstname">Prénom *</label>
+                                <input id="firstname" type="text" name="firstname" class="form-control" placeholder="Votre prénom" value="">
+                                <p class="comments"></p>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="name">Nom *</label>
+                                <input id="name" type="text" name="name" class="form-control" placeholder="Votre Nom" value="">
+                                <p class="comments"></p>
+                            </div>                        
+                            <div class="col-md-6">
+                                <label for="email">E-Mail *</label>
+                                <input id="email" type="email" name="email" class="form-control" placeholder="Votre e-mail" value="">
+                                <p class="comments"></p>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="phone">Téléphone</label>
+                                <input id="phone" type="tel" name="phone" class="form-control" placeholder="Votre téléphone" value="">
+                                <p class="comments"></p>
+                            </div>
+                            <div class="col-12">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" class="form-control" style="height:200px;" placeholder="Votre Message" value=""></textarea>
+                                <p class="comments"></p>
+                            </div>
+                            <div class="col-12">
+                                <p class="blue">* <strong>Ces informations sont requises.</strong></p>
+                            </div>
+                            <div class="col-12">
+                                <input type="submit" class="button1" value="Envoyer">
+                            </div>
+                        </div>
+                        
+                        
+                    </form>
+                </div>
+            </div>
+        </div>
+        </section>
+        <footer class="text-center">
+            <a href="#about"><span class="bi bi-chevron-up"></span></a>
+            <h5>Faire un site web</h5>
+        </footer>
+    </body>
+</html>
