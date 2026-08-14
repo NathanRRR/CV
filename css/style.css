@@ -366,6 +366,55 @@ section .heading h2{
     filter: none;
     -webkit-filter: none;
 }
+#portfolio .portfolio-split{
+    position: relative;
+}
+#portfolio .portfolio-split:hover .img-thumbnail{
+    filter: none;
+    -webkit-filter: none;
+}
+#portfolio .portfolio-split::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    margin-left: -1px;
+    background: rgba(255, 255, 255, 0.6);
+    pointer-events: none;
+}
+#portfolio .portfolio-split-link{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 50%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 8px;
+    color: #fff;
+    font-weight: bold;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+    background: rgba(0, 0, 0, 0);
+    opacity: 0;
+    transition: opacity 0.2s, background 0.2s;
+}
+#portfolio .portfolio-split-link:hover{
+    opacity: 1;
+}
+#portfolio .portfolio-split-left{
+    left: 0;
+}
+#portfolio .portfolio-split-left:hover{
+    background: rgba(13, 110, 253, 0.45);
+}
+#portfolio .portfolio-split-right{
+    right: 0;
+}
+#portfolio .portfolio-split-right:hover{
+    background: rgba(216, 44, 46, 0.55);
+}
 
 
 /* LOISIRS */
