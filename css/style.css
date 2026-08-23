@@ -486,6 +486,18 @@ footer h5{
     color: #fff;
     font-weight: normal;
 }
+footer .legal-links{
+    font-size: 13px;
+    margin-top: 10px;
+}
+footer .legal-links a{
+    color: #bbb;
+    text-decoration: none;
+}
+footer .legal-links a:hover{
+    color: #d82c2e;
+    text-decoration: underline;
+}
 
 
 
